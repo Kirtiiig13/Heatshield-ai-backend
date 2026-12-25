@@ -1,0 +1,16 @@
+greeting:
+  - hello:
+safety:
+  - createSafetyCheckIn:
+  - getSafetyCheckIns:
+  - deleteSafetyCheckIn:
+shift:
+  - createShiftPlan:
+  - getShiftPlans:
+  - getWorkerShiftPlans:
+  - deleteShiftPlan:
+worker:
+  - createWorker:
+  - getWorkers:
+  - updateWorker:
+  - deleteWorker:

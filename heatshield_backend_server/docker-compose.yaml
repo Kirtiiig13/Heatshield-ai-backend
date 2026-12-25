@@ -1,0 +1,30 @@
+services:
+  # Development services
+  postgres:
+    image: ghcr.io/serverpod/postgres:16
+    ports:
+      - "8090:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: heatshield_backend
+      POSTGRES_PASSWORD: "4MVzHuRLksaJe8Q81WqvBjAV_6Lc2T7I"
+    volumes:
+      - heatshield_backend_data:/var/lib/postgresql/data
+
+
+  # Test services
+  postgres_test:
+    image: ghcr.io/serverpod/postgres:16
+    ports:
+      - "9090:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: heatshield_backend_test
+      POSTGRES_PASSWORD: "qZur_1B5fXfaNrPHBXnPaIHFcIF38l75"
+    volumes:
+      - heatshield_backend_test_data:/var/lib/postgresql/data
+
+
+volumes:
+  heatshield_backend_data:
+  heatshield_backend_test_data:

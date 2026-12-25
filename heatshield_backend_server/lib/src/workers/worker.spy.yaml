@@ -1,0 +1,15 @@
+
+class: Worker
+table: workers
+
+fields:
+  name: String
+  workerCode: String
+  jobRole: String
+  workload: String
+  shiftDurationHours: int
+  clothingPpe: String
+  isAcclimatized: bool
+  hasShadeAccess: bool
+  hasWaterAccess: bool
+  createdAt: DateTime

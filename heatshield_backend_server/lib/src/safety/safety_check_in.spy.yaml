@@ -1,0 +1,14 @@
+
+class: SafetyCheckIn
+table: safety_check_ins
+
+fields:
+  workerId: int
+  workerName: String
+  workerCode: String
+  symptoms: String
+  severity: int
+  hasWaterAccess: bool
+  hasTakenRestBreak: bool
+  notes: String?
+  reportedAt: DateTime

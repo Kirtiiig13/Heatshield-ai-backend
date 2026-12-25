@@ -1,0 +1,13 @@
+class: ShiftPlan
+table: shift_plans
+
+fields:
+  workerId: int
+  workerName: String
+  workerCode: String
+  shiftDate: DateTime
+  startTimeMinutes: int
+  shiftHours: int
+  breakIntervalMinutes: int
+  breakDurationMinutes: int
+  createdAt: DateTime
